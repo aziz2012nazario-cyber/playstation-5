@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { useTranslation } from 'react-i18next';
 import { useForm } from 'react-hook-form';
 import { Users, AlertCircle, CheckCircle2 } from 'lucide-react';
-import room from '../assets/image copy 2.png'
+import room from '../assets/image copy 2.png';
 
 type BookingFormData = {
   firstName: string;

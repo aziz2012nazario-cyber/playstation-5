@@ -9,7 +9,7 @@ interface Booking {
   time: string;
   duration: number;
   roomId: number;
-  status?: 'pending' | 'arrived' | 'cancelled';
+  status?: 'pending' | 'arrived';
 }
 
 const getRoomName = (id: number) => {
