@@ -9,6 +9,7 @@ import Gallery from './components/Gallery';
 import Contact from './components/Contact';
 import Chatbot from './components/Chatbot';
 import Admin from './components/Admin';
+import Bar from './components/Bar';
 
 const Home = () => (
   <div className="flex flex-col gap-0">
@@ -17,6 +18,7 @@ const Home = () => (
     <Games />
     <Pricing />
     <Rooms />
+    <Bar />
     <Gallery />
     <Contact />
   </div>

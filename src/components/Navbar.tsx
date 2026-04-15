@@ -29,6 +29,7 @@ const Navbar = () => {
               <a href="#games" className="text-light-text hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">{t('games')}</a>
               <a href="#pricing" className="text-light-text hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">{t('pricing')}</a>
               <a href="#rooms" className="text-light-text hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">{t('rooms')}</a>
+              <a href="#bar" className="text-light-text hover:text-neon-green transition-colors px-3 py-2 rounded-md text-sm font-medium">Bar</a>
               <a href="#gallery" className="text-light-text hover:text-neon-blue transition-colors px-3 py-2 rounded-md text-sm font-medium">{t('gallery') || "Galereya"}</a>
             </div>
           </div>
@@ -64,6 +65,7 @@ const Navbar = () => {
           <a href="#games" onClick={() => setIsOpen(false)} className="text-xl font-medium text-light-text border-b border-white/5 pb-3">{t('games')}</a>
           <a href="#pricing" onClick={() => setIsOpen(false)} className="text-xl font-medium text-light-text border-b border-white/5 pb-3">{t('pricing')}</a>
           <a href="#rooms" onClick={() => setIsOpen(false)} className="text-xl font-medium text-light-text border-b border-white/5 pb-3">{t('rooms')}</a>
+          <a href="#bar" onClick={() => setIsOpen(false)} className="text-xl font-medium text-neon-green border-b border-white/5 pb-3">🍹 Bar</a>
           <a href="#gallery" onClick={() => setIsOpen(false)} className="text-xl font-medium text-light-text border-b border-white/5 pb-3">{t('gallery') || "Galereya"}</a>
           <Link to="/admin" onClick={() => setIsOpen(false)} className="text-xl font-bold text-neon-blue border-b border-white/5 pb-3 mt-2">Admin Panel</Link>
           <a href="#booking" onClick={() => setIsOpen(false)} className="mt-4 text-dark-bg bg-neon-blue py-4 px-4 flex items-center justify-center font-bold text-lg rounded-xl shadow-[0_0_15px_rgba(0,243,255,0.5)]">{t('booking')}</a>
