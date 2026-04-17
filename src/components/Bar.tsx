@@ -157,11 +157,10 @@ const Bar = () => {
             <button
               key={tab.key}
               onClick={() => setActiveTab(tab.key)}
-              className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all border ${
-                activeTab === tab.key
-                  ? 'bg-neon-green text-dark-bg border-neon-green box-shadow-neon-green'
-                  : 'bg-white/5 text-light-text border-white/10 hover:border-white/30'
-              }`}
+              className={`flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium transition-all border ${activeTab === tab.key
+                ? 'bg-neon-green text-dark-bg border-neon-green box-shadow-neon-green'
+                : 'bg-white/5 text-light-text border-white/10 hover:border-white/30'
+                }`}
             >
               {tab.label}
             </button>
@@ -192,9 +191,8 @@ const Bar = () => {
                 whileInView={{ opacity: 1, scale: 1 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.3, delay: index * 0.03 }}
-                className={`glass-panel rounded-xl overflow-hidden border transition-all ${
-                  inCart > 0 ? 'border-neon-green/50 shadow-[0_0_15px_rgba(57,255,20,0.2)]' : 'border-white/10 hover:border-white/30'
-                }`}
+                className={`glass-panel rounded-xl overflow-hidden border transition-all ${inCart > 0 ? 'border-neon-green/50 shadow-[0_0_15px_rgba(57,255,20,0.2)]' : 'border-white/10 hover:border-white/30'
+                  }`}
               >
                 <div className="relative h-28 sm:h-32 overflow-hidden">
                   <img src={item.image} alt={item.name} className="w-full h-full object-cover opacity-80" />
@@ -331,3 +329,4 @@ const Bar = () => {
 };
 
 export default Bar;
+
